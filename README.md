@@ -28,23 +28,9 @@ python hom_analysis.py       # extended analysis: figures/fig1..fig4, results/re
 hom_simulation.py   NumPy wave-packet model + Perceval cross-check
 hom_analysis.py     fits, visibility sweeps, loss / beam-splitter imbalance, Mach-Zehnder, QuTiP check
 figures/            PNG outputs         results/   JSON numbers behind every figure
-report/             report.tex, report.pdf (6 pages: theory, method, results, limits)
 ```
 Build the report: `cd report && pdflatex report.tex && pdflatex report.tex`.
 
 ## Theory in three lines
 Amplitudes of "both transmitted" (+1/2) and "both reflected" (−1/2) cancel for identical photons. For Gaussian
 wave packets P_coinc(τ) = ½[1 − I·exp(−τ²/4σ_t²)]; visibility V = 1 − 2P_coinc(0) = I.
-
-## Limitations
-Lossless ideal components unless varied explicitly; no detector noise or dark counts; Gaussian wave packets;
-two photons only. Agreement between NumPy and Perceval checks that the implementations are consistent, it is not an experimental validation.
-The 50 % classical-visibility limit is quoted from the literature, not simulated.
-
-## References
-Hong, Ou, Mandel, PRL 59, 2044 (1987); Heurtel et al., Quantum 7, 931 (2023), arXiv:2204.00602 (Perceval);
-Johansson, Nation, Nori, CPC 183, 1760 (2012) (QuTiP); Knill, Laflamme, Milburn, Nature 409, 46 (2001).
-(Only the Perceval reference was re-checked online; verify the others before submission.)
-
-## Citation / licence
-MIT licence. If you use this code, cite the libraries above. Simulation only: no experimental data.
