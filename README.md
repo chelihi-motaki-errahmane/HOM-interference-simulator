@@ -32,5 +32,5 @@ figures/            PNG outputs         results/   JSON numbers behind every fig
 Build the report: `cd report && pdflatex report.tex && pdflatex report.tex`.
 
 ## Theory in three lines
-Amplitudes of "both transmitted" (+1/2) and "both reflected" (−1/2) cancel for identical photons. For Gaussian
-wave packets P_coinc(τ) = ½[1 − I·exp(−τ²/4σ_t²)]; visibility V = 1 − 2P_coinc(0) = I.
+Amplitudes of "both transmitted" (+1/2) and "both reflected" (−1/2) cancel for identical photons (HOM effect).
+For Gaussianv wave packets P_coinc(τ) = ½[1 − I·exp(−τ²/4σ_t²)]; visibility V = 1 − 2P_coinc(0) = I.
