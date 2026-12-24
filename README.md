@@ -20,7 +20,7 @@ dip visibility depends on photon indistinguishability, beam-splitter ratio and l
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python hom_simulation.py     # original script: figures/hom_dip.png + Perceval check
-python hom_analysis.py       # extended analysis: figures/fig1..fig4, results/results.json (~10 s)
+python hom_analysis.py       # extended analysis: figures/fig1..fig4
 ```
 ## Theory in three lines
 
