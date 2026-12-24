@@ -23,5 +23,6 @@ python hom_simulation.py     # original script: figures/hom_dip.png + Perceval c
 python hom_analysis.py       # extended analysis: figures/fig1..fig4, results/results.json (~10 s)
 ```
 ## Theory in three lines
+
 Amplitudes of "both transmitted" (+1/2) and "both reflected" (−1/2) cancel for identical photons (HOM effect).
 For Gaussian wave packets P_coinc(τ) = ½[1 − I·exp(−τ²/4σ_t²)]; visibility V = 1 − 2P_coinc(0) = I.
